@@ -1,7 +1,11 @@
 = YAML
 Tamara Cook <tamara.cook@icloud.com>
+:toc:
+:numbered:
+:yaml: http://www.yaml.org
+:yaml-1.2: http://yaml.org/spec/1.2/spec.html
 
-http://www.yaml.org[YAML] ist ein Datenformat. Es ist also für sich
+{yaml}[YAML] ist ein Datenformat. Es ist also für sich
 gesehen keine Auszeichnungssprache wie die Wikisyntax, sondern es kann
 Datenstrukturen ausdrücken, die von Computern gelesen werden sollen. Als
 ein solches Austauschformat kann es für verschiedenste Zwecke eingesetzt
@@ -11,8 +15,8 @@ Schreibbarkeit durch Menschen optimiert, eignet sich also besonders für
 Situationen, in denen Menschen die Daten direkt editieren oder
 betrachten können sollen. Da es sehr viele Features gibt, gebe ich hier
 eine kleine Einführung in die für das WBT wesentlichen Bestandteile. Die
-Fähigkeiten von http://www.yaml.org[YAML] gehen weit über meine
-Einführung hinaus. In http://yaml.org/spec/1.2/spec.html[dieser
+Fähigkeiten von {yaml}[YAML] gehen weit über meine
+Einführung hinaus. In {yaml-1.2}[dieser
 Spezifikation] kann man alles nachlesen, wobei Kapitel 2 besonders
 interessant sein dürfte.
 
@@ -34,8 +38,7 @@ Die Werte können u.A. einem der folgenden Typen entsprechen:
 Unterobjekten enthalten kann
 
 [[die-scalar-typen]]
-Die Scalar-Typen
-~~~~~~~~~~~~~~~~
+# Die Scalar-Typen
 
 Scalars sind keine Objekte, sondern einfach Werte. Hier ist ein
 Beispielobjekt, das die drei Scalar-Typen Text, (String) Zahl (Number)
@@ -61,8 +64,7 @@ Computer-zu-Computer-Kommunikation wird das geläufigere JSON-Format
 genutzt.
 
 [[compounds]]
-Compounds
-~~~~~~~~~
+# Compounds
 
 Compounds sind dadurch von Scalars zu unterscheiden, dass sie keine
 Einfachen Werte mehr sind, sondern Objekte mit Eigenschaften und Werten.
@@ -97,8 +99,7 @@ Eigenschaften des Unterobjektes aufführen. Um wieder auszuleiten, rückt
 man die entsprechende Zeile wieder aus und ist wieder im Elternobjekt.
 
 [[listen-sequences]]
-Listen (sequences)
-~~~~~~~~~~~~~~~~~~
+# Listen (sequences)
 
 Listen sind ebenfalls Compounds und bestehen aus einer Sequenz von
 Werten. Eine Liste sollte nur Werte des selben Typs enthalten. Man
@@ -151,8 +152,7 @@ code,yaml------------------------------------------- code,yaml
 -------------------------------------------
 
 [[die-struktur-eines-lernkapitels]]
-Die Struktur eines Lernkapitels
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# Die Struktur eines Lernkapitels
 
 Zum Schluss ein verkürztes Lernkapitel, das Listen enthält, die Wert
 einer Kapiteleigenschaft sind und selbst Objekte enthalten. Es zeigt die
