@@ -5,6 +5,7 @@ Tamara Cook <tamara.cook@icloud.com>
 :yaml: http://www.yaml.org
 :yaml-1.2: http://yaml.org/spec/1.2/spec.html
 
+== Einleitung
 {yaml}[YAML] ist ein Datenformat. Es ist also für sich
 gesehen keine Auszeichnungssprache wie die Wikisyntax, sondern es kann
 Datenstrukturen ausdrücken, die von Computern gelesen werden sollen. Als
@@ -38,7 +39,7 @@ Die Werte können u.A. einem der folgenden Typen entsprechen:
 Unterobjekten enthalten kann
 
 [[die-scalar-typen]]
-# Die Scalar-Typen
+== Die Scalar-Typen
 
 Scalars sind keine Objekte, sondern einfach Werte. Hier ist ein
 Beispielobjekt, das die drei Scalar-Typen Text, (String) Zahl (Number)
@@ -99,7 +100,7 @@ Eigenschaften des Unterobjektes aufführen. Um wieder auszuleiten, rückt
 man die entsprechende Zeile wieder aus und ist wieder im Elternobjekt.
 
 [[listen-sequences]]
-# Listen (sequences)
+== Listen (sequences)
 
 Listen sind ebenfalls Compounds und bestehen aus einer Sequenz von
 Werten. Eine Liste sollte nur Werte des selben Typs enthalten. Man
@@ -152,7 +153,7 @@ code,yaml------------------------------------------- code,yaml
 -------------------------------------------
 
 [[die-struktur-eines-lernkapitels]]
-# Die Struktur eines Lernkapitels
+== Die Struktur eines Lernkapitels
 
 Zum Schluss ein verkürztes Lernkapitel, das Listen enthält, die Wert
 einer Kapiteleigenschaft sind und selbst Objekte enthalten. Es zeigt die
