@@ -38,7 +38,6 @@ Die Werte können u.A. einem der folgenden Typen entsprechen:
 * eine Liste, die Werte in Form von Text, Zahlen, True/False-Werten oder
 Unterobjekten enthalten kann
 
-[[die-scalar-typen]]
 == Die Scalar-Typen
 
 Scalars sind keine Objekte, sondern einfach Werte. Hier ist ein
@@ -48,6 +47,7 @@ Grundform von YAML-Strukturen. Die Eigenschaft „title“ ist ein Textwert,
 „position“ ist eine Zahl und „complete“ ist ein Boolean.
 
 .YAML-Objekt mit Scalars
+[source,yaml]
 ----
 title: Deskriptive Statistik
 position: 1
@@ -65,7 +65,6 @@ erstellten Inhalte genutzt wird. Intern als Austauschformat für
 Computer-zu-Computer-Kommunikation wird das geläufigere JSON-Format
 genutzt.
 
-[[compounds]]
 == Compounds
 
 Compounds sind dadurch von Scalars zu unterscheiden, dass sie keine
@@ -81,7 +80,9 @@ Tabulatorzeichen o.Ä. verwenden. Es gibt Texteditoren wie z.B.
 Notepad++, die einem bei Einrückungen helfen. Hier ein fiktives Beispiel
 mit Unterobjekt:
 
-code,yaml---------------------- code,yaml
+.Objekt mit Compound-Attribut
+[source,yaml]
+----
 Titel: Der Schwarm
 Autor: Frank Schätzing
 Formate:
@@ -90,7 +91,7 @@ Formate:
   Hörbuch: false
   Hörspiel: true
 Erscheinungsjahr: 1999
-----------------------
+----
 
 Während die Eigenschaften „Titel“, „Erscheinungsjahr“ und „Autor“
 Scalars sind, ist „Formate“ ein Compound bzw. Unterobjekt. Will man ein
@@ -100,7 +101,6 @@ Doppelpunkt den Zeilenumbruch und eine Einrückung ein. Nun kann man die
 Eigenschaften des Unterobjektes aufführen. Um wieder auszuleiten, rückt
 man die entsprechende Zeile wieder aus und ist wieder im Elternobjekt.
 
-[[listen-sequences]]
 == Listen (sequences)
 
 Listen sind ebenfalls Compounds und bestehen aus einer Sequenz von
@@ -108,7 +108,9 @@ Werten. Eine Liste sollte nur Werte des selben Typs enthalten. Man
 kennzeichnet einen Listeneintrag durch ein „- “ vor dem Wert, also
 Bindestrich und ein Leerzeichen. Hier ein paar Fibonacci-zahlen:
 
-code,yaml---- code,yaml
+.Liste mit Zahlen
+[source,yaml]
+----
 - 1
 - 2
 - 3
@@ -120,7 +122,9 @@ code,yaml---- code,yaml
 Eine Liste kann ebenfalls auch ein Unterobjekt sein, also der Wert einer
 Eigenschaft des Elternobjektes:
 
-code,yaml------------------------------- code,yaml
+.Liste mit Unterobjekt
+[source,yaml]
+----
 Thema: Psychologische Statistik
 Betreuer: Prof. Ulrich Glowalla
 Teammitglieder:
@@ -130,7 +134,7 @@ Teammitglieder:
   - Christian
   - Tamara
 Produkt: WBT
--------------------------------
+----
 
 Die Einrückung funktioniert hier auch wieder wie bei den Objekten.
 
@@ -141,7 +145,9 @@ Bindestriche zeigen, wann ein neuer Listenpunkt beginnt und innerhalb
 eines Listenpunktes müssen die Objekteigenschaften genau untereinander
 stehen. Hier eine Liste, die Objekte enthält:
 
-code,yaml------------------------------------------- code,yaml
+.Liste von Objekten
+[source,yaml]
+----
 - title: Deskriptive Statistik
   subtitle: beschreiben und zusammenfassen
   position: 1
@@ -151,9 +157,8 @@ code,yaml------------------------------------------- code,yaml
 - title: Korrelation und Regression
   subtitle: Zusammenhänge
   position: 5
--------------------------------------------
+----
 
-[[die-struktur-eines-lernkapitels]]
 == Die Struktur eines Lernkapitels
 
 Zum Schluss ein verkürztes Lernkapitel, das Listen enthält, die Wert
@@ -168,8 +173,9 @@ Zeilenumbruch und eine Einrückung einfügen. Dann kann man Text mit
 Zeilenumbrüchen schreiben und braucht nur wieder einmal auszurücken um
 wieder im normalen Objektmodus zu sein.
 
-code,yaml-------------------------------------------------------------------------------------------------------------------------------------------------
-code,yaml
+.Beispiel-Lernkapitel
+[source,yaml]
+----
 title: Skalenniveaus
 subtitle: Was kann man mit welchen Daten machen?
 description: |
@@ -197,4 +203,4 @@ tests:
       - text: antwort 2
         correct: true
         feedback: Feedback auf diese Antwort
--------------------------------------------------------------------------------------------------------------------------------------------------
+----
