@@ -47,11 +47,12 @@ und True/False (Boolean) veranschaulicht. Man sieht hier sehr gut die
 Grundform von YAML-Strukturen. Die Eigenschaft „title“ ist ein Textwert,
 „position“ ist eine Zahl und „complete“ ist ein Boolean.
 
-code,yaml---------------------------- code,yaml
+.YAML-Objekt mit Scalars
+----
 title: Deskriptive Statistik
 position: 1
 complete: true
-----------------------------
+----
 
 Das Angenehme an YAML ist hier, dass man diese Unterschiede beim
 Schreiben eigentlich kaum bemerkt, sondern einfach frei heraus schreiben
@@ -65,7 +66,7 @@ Computer-zu-Computer-Kommunikation wird das geläufigere JSON-Format
 genutzt.
 
 [[compounds]]
-# Compounds
+== Compounds
 
 Compounds sind dadurch von Scalars zu unterscheiden, dass sie keine
 Einfachen Werte mehr sind, sondern Objekte mit Eigenschaften und Werten.
