@@ -1,0 +1,15 @@
+= Markdown: Formatierungen und Auszeichnungen
+Tamara Cook <tamara.cook@icloud.com>
+:numbered:
+:pandoc: http://johnmacfarlane.net/pandoc/
+:pandoc-markdown: http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html
+
+== Einleitung
+
+Markdown ist eine Auszeichnungssprache, erfüllt also einen ähnlichen Zweck wie die Wikisyntax. Die Texte der Subkapitel (body-Eigenschaft) und die Beschreibung eines Kapitels (description) werden mit Markdown formatiert. Falls gewünscht, kann dies auch für die Testaufgaben übernommen werden. Generell bietet sich die Pipe-Variante mit den Zeilenumbrüchen gut an, weil man so auf der richtigen Einrückungsebene einfach in Markdown losschreiben kann. *Nochmal: unbedingt einen Texteditor besorgen, der sich um die Einrückungen kümmert.
+
+Markdown ist in vielen Anwendungsbereichen verbreitet, weil es auch als reiner Text noch passabel aussieht und schnell zu tippen ist. Aus Markdown können Webseiten (HTML) generiert werden, aber auch andere Dateiformate. So haben das WBT und die Downloadversionen die selbe Datenbasis. Ein Nachteil von Markdown ist eine giwesse Fragmentierung, die dadurch zustande kam, dass sich das ursprüngliche Markdown sozusagen als fertiggestellt betrachtet und nicht weiterentwickelt wird. Stattdessen gibt es nun viele Dialekte, die versuchen, Fähigkeiten wie Formelsatz, die Markdown ursprünglich nicht beherrscht, nachträglich einzubauen. Man muss sich also für einen den eigenen Ansprüchen gerecht werdenden Dialekt entscheiden. Ich verwende den Dialekt von {pandoc}[Pandoc], einem Format-Converter, der auch die Downloaddateien erzeugt. Wer sich über die verschiedenen Formatierungsmöglichkeiten in Markdown schlau machen möchte, kann sich {pandoc-markdown}[hier] den Markdowndialekt von Pandoc anschauen. Weil er auch mit ausgewachsenen Dokumenten umgehen können soll, gibt es dort einige Features, die im WBT wahrscheinlich nicht benötigt werden.
+
+== Markdown im WBT
+
+Überschriften sollten mindestens vierter Ordnung sein, weil die Kapitelüberschrift zweiter und die Subkapitelüberschrift dritter Ordnung ist.
