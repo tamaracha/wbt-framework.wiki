@@ -168,7 +168,7 @@ sind eine Liste, ein Subkapitel wiederum ist ein Objekt. Testaufgaben
 (tests) ist ebenfalls eine Liste, eine Testaufgabe ist ein Objekt und
 enthält Antwortoptionen, die wiederum eine Liste sind. Wenn man
 Zeilenumbrüche in einem Textwert haben möchte, muss man dort, wo man
-normalerweise den Text hinschreiben würde, einen Slash (|) setzen, einen
+normalerweise den Text hinschreiben würde, einen Pipe (|) setzen, einen
 Zeilenumbruch und eine Einrückung einfügen. Dann kann man Text mit
 Zeilenumbrüchen schreiben und braucht nur wieder einmal auszurücken um
 wieder im normalen Objektmodus zu sein.
