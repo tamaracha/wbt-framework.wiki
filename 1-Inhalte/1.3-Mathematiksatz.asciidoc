@@ -80,7 +80,7 @@ Eine Summe beginnt mit dem Befehl `\sum` (ohne Argument), dann kommt die Laufvar
 [source, latex]
 ----
 $$\overline{x} = \frac{\sum _{i=1} ^n x_i}{n}$$
-$$s^2 = \frac{_sum _{i=1} ^n {(x_i - \overline{x})^2}}{n}$$
+$$s^2 = \frac{\sum _{i=1} ^n {(x_i - \overline{x})^2}}{n}$$
 $$s = \sqrt{s^2}$$
 ----
 
@@ -91,5 +91,5 @@ Es gibt Befehle zum Erzeugen von griechischen Buchstaben, die jeweils so heißen
 .Schätzer der Populationsvarianz
 [source, latex]
 ----
-$$\hat{\sigma}^2 = \frac{_sum _{i=1} ^n {(x_i - \overline{x})^2}}{n-1}$$
+$$\hat{\sigma}^2 = \frac{\sum _{i=1} ^n {(x_i - \overline{x})^2}}{n-1}$$
 ----
