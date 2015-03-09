@@ -2,6 +2,7 @@
 Tamara Cook <tamara.cook@icloud.com>
 :numbered:
 :toc:
+:stem: latexmath
 :latex: http://www.latex-project.org
 
 Formeln, mathematische Ausdrücke und Variablen werden in der Syntax von {latex}[LaTeX] in den Text geschrieben. Um Ausdrücke im Fließtext einzuschieben, werden sie mit Dollarzeichen umschlossen: $2+2 = 4$. Doppelte Dollarzeichen erzeugen eine Formel auf einer eigenen Zeile: $$2+2 = 4$$. Diese Konvention sollte für das WBT unbedingt eingehalten werden, auch wenn es für „richtige“ Dokumente in [LaTeX] anders empfohlen wird. Es folgen ein paar interessante Befehle für die Formelkonstruktion. Viele sind einfach Symbole, es gibt aber auch Befehle, die z.B. Zahlen als Argumente in geschweiften Klammern aufnehmen.
