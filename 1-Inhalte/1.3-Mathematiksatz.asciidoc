@@ -27,17 +27,20 @@ Ein Subscript wird mit dem _ (Unterstrich) ausgedrückt: `$x_i + y_i$`. Soll das
 Ein Superscript wird mit dem ^ (Dach-Zeichen) erzeugt: `$x^2$`. Hier gilt ebenfalls: ohne Klammern nur ein Zeichen, mit Klammern die eingeklammerten Zeichen. Natürlich kann man auch eine runde Klammer quadrieren: `$(x_i - x_j)^2$`.
 
 == Quadratwurzel, Querstrich und Hut
+
 Die Quadratwurzel ist der Befehl `\sqrt`, der eine Zahl akzeptiert: `$\sqrt{9} = 3$`.
 
 Der Querstrich, wie er z.B. für das arithmetische Mittel verwendet wird, ist der Befehl `\overline` und akzeptiert einen Variablennamen: `$\overline{x}$`.
 
 Der Hut für Schätzwerte wird mit dem Befehl `\hat` erzeugt, der einen Variablennamen akzeptiert: `$\hat{y}$`.
 
-==# Bruch und Summe
+== Bruch und Summe
+
 Ein Bruch wird durch `\frac` erzeugt, das zwei Argumente akzeptiert (Zähler und Nenner), also zwei direkt aneinandergehängte geschweifte Klammerpaare: `$\frac{3}{4}$`.
 
 Eine Summe beginnt mit dem Befehl `\sum` (ohne Argument), dann kommt die Laufvariable bzw. der Initialwert als Subscript, dann der Maximalwert als Superscript, und schließlich das, worüber summiert werden soll. So lautet z.B. die Formel für den Mittelwert, wobei die Summe der Zähler eines Bruchs ist:
 `$$\overline{x} = \frac{\sum _{i=1} ^n x_i}{n}$$`
 
-==# Griechische Buchstaben
+== Griechische Buchstaben
+
 Es gibt Befehle zum Erzeugen von griechischen Buchstaben, die jeweils so heißen wie der zu erzeugende Buchstabe: $\alpha \beta \gamma \sigma$.
