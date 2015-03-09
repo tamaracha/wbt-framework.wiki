@@ -17,7 +17,7 @@ $$y = a + bx$$
 ----
 
 .Geradengleichung
-[stem]
+[math]
 ++++
 y = a + bx
 ++++
