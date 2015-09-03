@@ -27,7 +27,7 @@ sudo chown node:node /var/node
 Es werden ein paar Tools benötigt um das WBT zu betreiben:
 
 === Git
-Installiere Git, z.B. über die Paketverwaltung deiner Linuxdistribution: `bash sudo aptitude install git`
+Installiere Git, z.B. über die Paketverwaltung deiner Linuxdistribution: `sudo aptitude install git`
 
 === Mongodb
 {mongodb}[Mongodb] ist die Datenbank, die das wBT nutzt um Inhalte und benutzerinteraktionen zu speichern und abzurufen. Installiere es mit der Paketverwaltung deines Betriebssystems.
@@ -73,7 +73,7 @@ vi /etc/init.d/pm2-init.sh
 exit
 ```
 
-Jetzt bist du wieder der Benutzer node. Führe noch einmal `pm2 save`aus. Dadurch weiß PM2, dass es die gerade laufenden Apps nach einem Reboot wieder starten soll.
+Jetzt bist du wieder der Benutzer node. Führe noch einmal `pm2 save` aus. Dadurch weiß PM2, dass es die gerade laufenden Apps nach einem Reboot wieder starten soll.
 
 === Nginx einrichten
 Das WBT läuft zwar schon, ist aber nur lokal erreichbar (nicht aus dem Internet) und liefert keine statischen Dateien aus. Um beides zu gewährleisten, wird Nginx konfiguriert.
