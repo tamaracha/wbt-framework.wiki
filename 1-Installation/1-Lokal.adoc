@@ -1,0 +1,84 @@
+= Installieren des WBT auf einem lokalen System
+Tamara Cook <tamara.cook@icloud.com>
+:toc:
+:numbered:
+:progit: http://git-scm.com/book/de/v1
+:homebrew: http://brew.sh
+:github-join: https://github.com/join
+:github-mac: https://mac.github.com
+:github-windows: https://windows.github.com
+:nginx: http://nginx.org/en/download.html
+:nodejs: https://nodejs.org/download/
+:mongodb: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/
+
+.Ziele
+- [ ] das WBT auf deinem lokalen PC installieren
+- [ ] daran arbeiten, Veränderungen vornehmen
+- [ ] deine Veränderungen validieren: funktioniert alles wunschgemäß?
+- [ ] deine Änderungen mit Git dokumentieren
+
+== Installation
+
+=== Exkurs: Was soll das mit diesem Git?
+
+NOTE: Github ist nur eine Hosting-Plattform für Code-Projekte, und Git ist die zugrundeliegende Technologie.
+
+Git ist ein Tool zur Versionskontrolle, man kann damit Schnappschüsse eines Projektes machen und kann es in einen früheren Zustand zurückversetzen. Es merkt sich dabei, welche Dateien wie geändert wurden. Sehr wichtig ist auch das Branching, eine Art Divergenzfeature. Es gibt i.d.R. einen Masterbranch, das ist die Hauptversion des projektes, die immer den neuesten stabilen Code enthält. Durch Branching kann man eine neue Idee in einem neuen Branch ausprobieren, schön regelmäßig Schnappschüsse machen und den Neue-Idee-Branch mit dem Masterbranch zusammenführen, wenn alles funktioniert wie gewünscht. Git kommt mit Änderungen von verschiedenen Benutzern klar, was bei normalen Dateibackups zu Chaos führen würde. Git beschwert sich, wenn du versuchst, Änderungen hochzuladen, die nicht der neuesten Version auf Github entsprechen. Das mag manchmal vielleicht etwas nervig sein, überwiegt aber die Nachteile eines Totalchaos bei Weitem.
+
+So, jetzt aber Butter bei die Fische. In {progit}[diesem Buch] gibt es viel mehr Infos und das muss ja hier nicht alles wiederholt werden.
+
+=== Git installieren
+
+Erst mal brauchst du Git. Bitte {github-join}[registriere] dich bei Github.
+
+Windows::
+Weil Git ein eher unixuides Geschöpf ist, brauchst du etwas Ausstattung, damit Git sich auf deinem Rechner wohl fühlt. {github-windows}[Github For windows] scheint diese Aufgabe ganz gut zu erfüllen. Wenn du es installierst, hast du eine kleine Linux-Kommandozeile (Shell), Git und eine grafische Benutzeroberfläche. Wenn du nach deinem Login gefragt wirst und dich anmeldest, kriegst du vielleicht eine E-Mail, derzufolge ein neuer SSH-Key erzeugt wurde; das ist gut so. Ich habe mir das grafische Tool mal angesehen und es macht einen netten Eindruck, ist aber für mich nicht barrierefrei und deshalb nicht voll erschließbar. Ich kenne mich mit der Kommandozeilenbedienung besser aus und würde hier gern hauptsächlich diese Art der Bedienung beschreiben. Inhaltlich macht es ja keinen Unterschied, nur ist grafisch vielleicht etwas angenehmer als das Eintippen von Befehlen in die Kommandozeile. Im Startmenü und auf dem desktop müsstest du schließlich sowohl Github (grafisch), als auch Git Shell (Kommandozeile) finden.
+Mac OS X::
+Eine etwas ältere Git-Version ist bereits vorinstalliert. Falls du {homebrew}[Homebrew] benutzt (von mir wärmstens empfohlen), kannst du dir auch die neueste Version installieren. Es gibt auch für OS X eine {github-mac}[grafische Benutzeroberfläche] von Github, die noch weniger barrierefrei ist als die für Windows.
+Linux::
+Der Paketmanager deiner Distro müsste Git im Angebot haben.
+
+Prima, jetzt hast du ein funktionierendes Git. Unix-Benutzer legen sich am besten einen Ordner an, in dem sie Github-Projekte verwalten. Windows-Benutzer haben ihn wahrscheinlich schon beim Setup angelegt.
+
+=== Das WBT von Github runterladen
+
+Git ist keine Fernbedienung für einen Clouddienst. Man holt sich eine Kopie vom Server auf seinen lokalen Rechner (klonen), dokumentiert mit Hilfe von Git seinen Fortschritt und schickt gelegentlich seinen neuesten Stand auf den Server, wenn es sinnvoll erscheint. Internetzugang ist also nur nötig, wenn man dem Server, also seinen Arbeitskollegen, seinen neusten Stand mitteilen will. Klone jetzt das WBT nach einer der beiden folgenden Methoden:
+
+.Variante 1: Klonen mit grafischer Benutzeroberfläche
+* Melde dich im Browser bei Github an, falls du gerade ausgelogt bist
+* Gehe auf die Startseite des WBT bei Github: [https://github.com/tamaracha/statistikwbt].
+* Klicke den „Clone to Desktop“-button an und bestätige mit OK
+
+.Variante 2: Klonen mit der Shell
+* Öffne Git Shell (Desktop-Verknüpfung oder Startmenü), unter OS X öffne Terminal (Dienstprogramme).
+* Unter Windows bist du bereits am richtigen Ort, ansonsten navigiere in den Ordner, wo deine Github-Projekte liegen sollen: `~/github`.
+* Gib folgendes ein um das WBT zu klonen: `git clone https://github.com/tamaracha/statistikwbt`.
+
+Nun hast du eine lokale Kopie des WBT in deinem Github-Ordner liegen. Eigentlich könntest du jetzt schon Änderungen vornehmen und mit Git Schnappschüsse erstellen. Falls du deine Änderungen auch auf Funktionstüchtigkeit hin validieren willst, geht die Installation noch ein bisschen weiter. Andernfalls kannst du den Rest des Installationskapitels überspringen.
+
+.Ziele
+- [x] das WBT auf deinem lokalen PC installieren
+- [ ] daran arbeiten, Veränderungen vornehmen
+- [ ] deine Veränderungen validieren: funktioniert alles wunschgemäß?
+- [ ] deine Änderungen mit Git dokumentieren
+
+=== Software um das WBT lokal zu starten
+
+Weil das WBT keine einfache statische Webseite ist, braucht es ein bisschen zusätzliche Software um lokal zu laufen. Dein Rechner wird gewissermaßen ein Server, der aber keine anfragen aus dem Internet entgegennimmt. Ich kenne für Windows keine nichtinvasive Lösung, es bleiben durch das Installieren dieser Software also ein paar Spuren im System, wie es ja meistens der Fall ist. Du kannst vielleicht einen Wiederherstellungspunkt anlegen, falls du dir die Möglichkeit vorbehalten willst, deinen PC wieder auf den Zustand vor der Installation zurückzusetzen.
+
+==== Node.JS
+
+Es geht los mit Node.JS. Damit kann man in der JavaScript-Sprache Server-Apps programmieren, wo man genau bestimmen kann, wie sie auf Anfragen vom Browser reagieren soll; sozusagen das neue PHP, nur dass Server und Browser die selbe Programmiersprache verwenden. Der Node-Server des WBT händelt die Benutzeranmeldung oder gibt die gewünschten Inhalte zurück, je nach dem, was man im Browser macht. {nodejs}[Hier] kann man sich seine passende Version herunterladen und installieren. Unter Mac OS X kann der Einsatz von {homebrew}[Homebrew] sinnvoll sein.
+
+==== Mongodb
+
+Mongodb ist das Datenbanksystem, das sowohl die Inhalte, als auch die Benutzer des WBT bereitstellt. In diesem Fall ist Node.JS sozusagen der Vermittler zwischen dem Webbrowser und der Datenbank.
+
+Windows::
+In {mongodb}[dieser Anleitung] wird erklärt, wie man Mongodb unter Windows installiert. Sie lügt allerdings etwas hinsichtlich des Installationsortes, der jetzt nämlich unter `C:\Programme`ist. Du musst noch einen Ordner unter `C:\data\db`erstellen. Dann kannst du die Datei `C:\Programme\mongodb\server\3.0\bin\mongod.exe`doppelklicken (vllt. Verknüpfung anlegen) und Mongodb läuft. Es geht dann eine Dosbox auf, der einen über das Laufen von Mongodb informiert. Durch das Schließen dieser Dosbox oder betätigen von CTRL+c kannst du Mongodb beenden. 
+Mac OS X::
+Unter OS X besteht wieder die Möglichkeit, es via {homebrew}[Homebrew] zu beziehen. Wenn man bei der Installation via Homebrew den Anweisungen folgt, kann man Mongodb einfach als Autostart-Dienst für Launchd konfigurieren. Mongodb startet dann immer selbst, wenn der Mac neu startet und man sich angemeldet hat.
+
+==== NginX
+
+So, wir haben es bald geschafft. 
