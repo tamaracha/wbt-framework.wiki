@@ -87,7 +87,7 @@ ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default
 
 Es folgt eine Beispielkonfiguration, die ohne weiteres funktionieren sollte. Füge sie in die Datei ein und starte Nginx neu.
 
-```
+```nginx
 server {
   server_name domain.de;
   listen 443 ssl spdy;
@@ -122,7 +122,7 @@ server {
 
 Wenn noch mehr Apps hinzukommen, müssen sie als weitere Location-Blocks entsprechend dem zweiten Block oben eingefügt werden. Lege die Datei /etc/nginx/conf.d/proxy.conf an und füge folgendes ein. Diese Einstellungen gelten dann für alle Node-Apps, an die Nginx Anfragen weiterreicht.
 
-```
+```nginx
 proxy_set_header Host $host;
 proxy_set_header X-Real-IP $remote_addr;
 proxy_redirect off;
@@ -134,7 +134,7 @@ proxy_hide_header X-Powered-By;
 
 Es folgen noch ein paar weitere modifizierte Einstellungen in /etc/nginx/nginx.conf, die vor allem SSL und gzip betreffen.
 
-```
+```nginx
 http {
 	include mime.types;
 	default_type application/octet-stream;
